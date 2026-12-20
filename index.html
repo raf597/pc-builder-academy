@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PC Builder Academy | Build your first PC</title>
+  <meta name="description" content="A first-time builder’s guide to desktop PC parts, installation and first boot. Practice with a virtual build and quiz.">
+  <meta name="theme-color" content="#070b13">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+<body data-bs-theme="dark">
+<!-- Bootstrap collapses these links into a menu on small screens. -->
+<nav class="navbar navbar-expand-lg sticky-top" aria-label="Main menu">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><img src="images/logo.svg" width="38" alt=""> PC Builder <span>Academy</span></a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <div class="navbar-nav mx-auto">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#start">Getting Started</a>
+        <a class="nav-link" href="#tutorial">Tutorial</a>
+        <a class="nav-link" href="#practice">Practice</a>
+        <a class="nav-link" href="#tips">Tips &amp; Resources</a>
+      </div>
+      <button class="btn outline" id="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>Install app</button>
+    </div>
+  </div>
+</nav>
+<main>
+  <section id="home">
+    <img class="tower" src="images/tower.png" alt="Black desktop tower with blue fans, illuminated RAM and a graphics card inside">
+    <div class="container">
+      <div class="eyebrow">Beginner’s build guide</div>
+      <h1>Build your<br><span>first PC.</span></h1>
+      <p>Learn what each part does, put it all together, and practice your first build in a virtual PC case.</p>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="btn primary" href="#start">Start building</a>
+        <a class="btn outline" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l13-8Z" fill="currentColor"/></svg>Watch demo</a>
+      </div>
+      <div class="meta">
+        <span><svg viewBox="0 0 24 24"><path d="M4 20v-5m7 5V9m7 11V3" stroke-width="4"/></svg>Beginner</span>
+        <span><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>8 steps</span>
+        <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>15 min lesson</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="start" class="container">
+    <div class="eyebrow">Getting started</div>
+    <h2>Meet the components</h2>
+    <p>Pick a part to learn its job and what to check before buying it.</p>
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <div id="parts" class="choices"></div>
+        <div id="partInfo" aria-live="polite"></div>
+      </div>
+      <figure class="col-lg-6">
+        <img src="images/motherboard.svg" alt="Example motherboard. CPU power at top left, socket at upper center, RAM and 24-pin power on the right, M.2 above PCIe x16, battery below.">
+        <figcaption>Motherboard map · Check your model’s manual for exact positions.</figcaption>
+      </figure>
+    </div>
+    <div id="walkthrough">
+      <h3>Choosing Your PC Components with BuildCores</h3>
+      <p>Follow along as I choose parts for a desktop and preview the build in 3D. Watch how the estimated price and power use change as each part goes in.</p>
+      <video id="studentVideo" controls playsinline preload="metadata" aria-label="Choosing PC components in BuildCores" src="videos/my-build.mp4"></video>
+      <p class="mt-3">Try it yourself. Choose a different graphics card and compare the new total with your budget. Check the card’s length against the space inside your case.</p>
+    </div>
+    <h3>Prepare your workspace <small id="ready"></small></h3>
+    <div class="checks">
+      <label><input type="checkbox"> Clear a dry, well-lit table away from carpet. Gather a Phillips screwdriver and a screw tray.</label>
+      <label><input type="checkbox"> Check CPU support, memory type, cooler clearance, case size, graphics card length and power requirements.</label>
+      <label><input type="checkbox"> Switch the power supply off and unplug it. Use an antistatic strap as directed and handle boards by the edges.</label>
+      <label><input type="checkbox"> Keep the case, cooler and motherboard manuals nearby. Never open the power supply or mix modular cables from different units.</label>
+    </div>
+  </section>
+
+  <section id="tutorial" class="band">
+    <div class="container">
+      <div class="eyebrow">Tutorial</div>
+      <h2>Assemble your desktop</h2>
+      <p>This example uses a desktop board, two memory sticks, an M.2 drive and a dedicated graphics card. Follow your hardware manuals when they differ.</p>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6" id="steps"></div>
+        <figure class="col-lg-6 text-center">
+          <img id="stepArt" src="images/cpu-installation.svg" alt="Match the CPU triangle to the socket marker">
+          <figcaption id="caption"></figcaption>
+        </figure>
+      </div>
+      <div id="demo" class="row g-4 align-items-center">
+        <div class="col-lg-5">
+          <h3>Installing Your PC Components</h3>
+          <p>See how to align the CPU, RAM and graphics card. Pause at each diagram to compare it with your parts.</p>
+          <details><summary>Read the narration transcript</summary><p>Open the socket latch and hold the CPU by its edges. Match the triangles, lower the chip gently, and secure the latch.</p><p>Open the clips on the recommended RAM slots. Align each stick’s notch with the ridge in the slot. Press evenly until it clicks.</p><p>With the PC unplugged, remove the matching covers from the back of the case. Open the latch on the main graphics card slot. Press the card straight in, screw down the bracket, and connect any required power cables.</p></details>
+        </div>
+        <div class="col-lg-7"><video controls playsinline preload="metadata" aria-label="Three illustrated installation demonstrations" src="videos/guide.mp4"><track kind="captions" src="videos/guide.vtt" srclang="en" label="English" default></video></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="practice" class="container">
+    <div class="eyebrow">Practice</div>
+    <h2>Build a virtual PC</h2>
+    <p>Choose the part that matches each clue. This diagram shows where parts end up. For physical installation order, use the tutorial above.</p>
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6"><img class="case" id="case" src="images/build0.svg" alt="Empty case"></div>
+      <div class="col-lg-6">
+        <div class="d-flex justify-content-between align-items-center"><b id="progress"></b><button id="reset" class="linkbtn">Reset build</button></div>
+        <progress id="meter" max="8" value="0" aria-label="Parts installed"></progress>
+        <h3 id="clue"></h3>
+        <div id="options" class="choices"></div>
+        <p id="message" role="status"></p>
+      </div>
+    </div>
+    <div class="quiz" id="quiz">
+      <div class="eyebrow">Knowledge check</div>
+      <h3 id="question"></h3>
+      <div id="answers"></div>
+      <p id="feedback" role="status"></p>
+      <button class="btn primary" id="next" hidden>Next question</button>
+    </div>
+  </section>
+
+  <section id="tips" class="band">
+    <div class="container">
+      <div class="eyebrow">Tips &amp; resources</div>
+      <h2>Troubleshoot the first boot</h2>
+      <p>Before touching internal parts, shut down, switch off the power supply and unplug the computer.</p>
+      <details><summary>Nothing happens when I press power</summary><p>Check the outlet, power cord and rear switch. With the PC unplugged, compare the front-panel power switch pins, 24-pin motherboard plug and CPU power connection with the board manual.</p></details>
+      <details><summary>The fans spin but there’s no picture</summary><p>Check monitor input and use the graphics card’s video outputs. Allow time for first-boot memory training. If needed, power down and test one memory stick in the manual’s recommended slot.</p></details>
+      <details><summary>The CPU temperature rises quickly</summary><p>Shut down immediately. Check the cooler mount, protective film, thermal paste and fan or pump connections before restarting.</p></details>
+      <h3 class="mt-5">Explore online</h3>
+      <div class="resources">
+        <a href="https://www.buildcores.com/">BuildCores 3D builder</a>
+        <a href="https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html">Intel assembly guide</a>
+        <a href="https://www.asus.com/support/faq/1047257/">ASUS memory guide</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="container d-flex flex-wrap justify-content-between gap-3"><b>PC Builder Academy</b><span id="offline">Offline status pending</span><a href="#home">Back to top</a></footer>
+<div class="modal fade" id="instructions" tabindex="-1" aria-labelledby="installTitle">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content p-4">
+    <div class="d-flex justify-content-between"><h3 id="installTitle">Install the academy</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <p>Open the site over HTTPS or localhost. In Chrome or Edge, use Install in the address bar or browser menu if available. On iPhone, use Safari’s Share menu and choose Add to Home Screen.</p>
+    <p>Wait for “Core lesson saved offline” in the footer before disconnecting. Both videos work offline. External sites need internet.</p>
+  </div></div>
+</div>
+</body>
+</html>

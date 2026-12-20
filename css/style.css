@@ -1,0 +1,103 @@
+/* Change the theme here. Bootstrap handles the grid and mobile menu. */
+:root {
+  --blue: #528fff;
+  --button: #2160ed;
+  --ink: #070b13;
+  --line: #263247;
+  --soft: #b5c2d8;
+}
+html {scroll-padding-top: 76px}
+body {background:var(--ink); color:#f6f8ff; font: 1.1rem/1.65 Arial,sans-serif}
+.container {max-width:1216px; padding-inline:28px}
+.navbar {min-height:76px;background:#070b13fa;border-bottom:1px solid #ffffff18}
+.navbar-brand {font-weight:750;letter-spacing:-.8px;font-size:1.32rem}
+.navbar-brand img {margin-right:6px}
+.navbar-brand span, h1 span {color:var(--blue)}
+.navbar-nav {gap:1vw}
+.navbar .nav-link {font-size:1rem;color:#c1cadd;font-weight:500}
+.navbar .nav-link.active,.navbar .nav-link:hover {color:#70a7ff;text-decoration:underline;text-underline-offset:10px;text-decoration-thickness:2px}
+svg {width:20px;height:20px;stroke:currentColor;stroke-width:1.8;fill:none;vertical-align:-4px;margin-right:8px;stroke-linejoin:round}
+.btn {font-size:1.03rem;font-weight:600;border-radius:9px;padding:14px 25px;color:white}
+.primary {background:var(--button)}
+.primary:hover {background:#144bc5;color:white}
+.outline {background:#0d14208a;border:1px solid #47546b}
+.outline:hover {border-color:var(--blue);background:#132546;color:white}
+#install {padding:9px 16px;font-size:.95rem}
+section {padding-block:84px}
+#home {position:relative;isolation:isolate;overflow:hidden;background:#030710;border-bottom:1px solid var(--line);padding:clamp(60px,6vw,96px) 0}
+.tower {position:absolute;right:0;top:0;width:71%;height:100%;object-fit:cover;object-position:66% 47%;z-index:-2}
+#home:before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#050913 0%,#050913 29%,#050913db 38%,transparent 61%),linear-gradient(0deg,#070b1399,transparent 15%,transparent 88%,#070b1355)}
+.eyebrow {display:flex;align-items:center;gap:13px;text-transform:uppercase;letter-spacing:2.5px;font-weight:bold;font-size:.85rem;color:#73abff;margin-bottom:18px}
+.eyebrow:before {content:"";display:block;width:34px;height:3px;background:var(--blue)}
+h1,h2,h3 {font-weight:750;letter-spacing:-.045em;line-height:1.1}
+h1 {font-size:clamp(4rem,7.6vw,7rem);line-height:.98;letter-spacing:-.065em;margin:24px 0}
+h2 {font-size:clamp(2.1rem,4vw,3.25rem);margin-bottom:16px}
+h3 {font-size:1.55rem;margin-bottom:16px;letter-spacing:-.025em}
+p {color:var(--soft);max-width:68ch;margin-bottom:24px}
+#home p {max-width:min(42vw,465px);font-size:1.23rem;line-height:1.55;margin:0 0 32px;color:#c4cfe1}
+.meta {display:flex;flex-wrap:wrap;gap:22px;color:#c2cde0;font-size:.95rem;margin-top:38px}
+.meta svg {color:#70a9ff}
+.band {background:#0d1421;border-block:1px solid var(--line)}
+figure img,.case {display:block;width:100%;max-width:540px;margin:auto}
+figure {margin:0}
+figcaption,footer,small {color:var(--soft);font-size:.95rem;text-align:center}
+.choices,#answers {display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.choices button,#answers button {background:#101b2d;border:1px solid #304059;color:white;padding:12px 15px;border-radius:8px;font-size:1rem;text-align:left;line-height:1.45}
+.choices button[aria-pressed=true],.choices button:hover,#answers button:hover:enabled {background:#122d59;border-color:#629fff}
+.choices button:disabled {opacity:.55}
+button:focus-visible,a:focus-visible,summary:focus-visible {outline:3px solid #76dfff;outline-offset:4px}
+#partInfo {margin-top:20px;min-height:135px}
+.checks {display:grid;grid-template-columns:1fr 1fr;gap:16px 36px}
+.checks label {display:flex;align-items:flex-start;gap:14px;color:var(--soft);cursor:pointer}
+input[type=checkbox]{flex:none;width:20px;height:20px;accent-color:var(--button);margin-top:4px}
+#ready {margin-left:12px;letter-spacing:0}
+details {border-bottom:1px solid #344158}
+summary {padding:16px 0;font-weight:600}
+details[open] summary {color:#83b6ff}
+details p {font-size:1.04rem}
+#demo {margin-top:60px;border-top:1px solid var(--line);padding-top:36px}
+video {width:100%;display:block;border-radius:14px;border:1px solid #34445d;background:#030710}
+audio {display:block;width:95%;margin-block:10px}
+#walkthrough {max-width:850px;margin:50px auto}
+.case {max-width:450px}
+.linkbtn {color:#91beff;background:none;border:none;text-decoration:underline}
+progress {width:100%;height:12px;accent-color:var(--blue);margin:14px 0 25px}
+#message,#feedback {margin-top:18px;min-height:2em}
+.quiz {border-top:1px solid var(--line);margin-top:54px;padding-top:48px}
+#answers .correct {border-color:#43dbab;background:#0c4436}
+#answers .wrong {border-color:#f48181;background:#602331}
+.resources {display:flex;gap:15px 35px;flex-wrap:wrap}
+a {color:#8ebeff;text-underline-offset:4px}
+footer {padding-block:36px}
+@media(min-width:1500px){.tower{width:1060px;right:calc(50% - 780px);mask-image:linear-gradient(90deg,transparent,#000 24%,#000 88%,transparent)}}
+@media(max-width:1100px){.navbar-nav{gap:0}.navbar .nav-link{font-size:.91rem}.navbar-brand{font-size:1.15rem}.tower{width:72%;object-position:62% center}}
+@media(max-width:991px){
+  .navbar-collapse{padding-bottom:20px}.navbar-nav{margin-bottom:14px}
+  .navbar .nav-link{font-size:1.05rem}
+  section{padding-block:55px}.checks{grid-template-columns:1fr}
+  #partInfo{min-height:0}figure{margin-bottom:25px}
+  #home .meta{gap:14px;font-size:.88rem}
+}
+@media(max-width:800px){
+  .container{padding-inline:20px}
+  #home{display:flex;flex-direction:column-reverse;padding:45px 0 0}
+  .tower{position:relative;width:100%;height:clamp(305px,75vw,460px);object-position:98% center;mask-image:linear-gradient(transparent,#000 12%,#000 91%,transparent);margin-top:10px}
+  #home:before{display:none}
+  #home p{max-width:500px;font-size:1.12rem}
+  h1{font-size:clamp(3.6rem,13vw,5.2rem)}
+  .btn{padding:12px 17px;font-size:1rem}
+  #home .meta{margin-top:26px;gap:12px}
+  .meta svg{width:16px;margin-right:4px}
+  #answers{grid-template-columns:1fr}
+  .choices button{padding:10px}
+  footer{flex-direction:column}
+}
+@media(max-width:380px){.navbar-brand{font-size:1rem;margin-right:0}.btn{padding:10px}.meta{gap:7px!important}.meta svg{display:none}}
+/* Keep the tower in frame on small tablets. */
+@media(min-width:801px) and (max-width:991px){
+  .tower{width:63%;object-fit:contain;object-position:right center;background:#030710}
+  #home p{max-width:43vw}
+}
+@media(min-width:500px) and (max-width:800px){
+  .tower{object-fit:contain;background:black;object-position:center}
+}
